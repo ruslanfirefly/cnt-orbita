@@ -7,3 +7,4 @@ deploy_config
 .deploy_manifest.json
 .env.deploy
 *.lock
+__pycache__/
