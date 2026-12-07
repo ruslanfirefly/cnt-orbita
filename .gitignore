@@ -4,5 +4,6 @@ resources
 GEMINI.md
 .deploy_config
 deploy_config
+.deploy_manifest.json
 .env.deploy
 *.lock
